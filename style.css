@@ -1,0 +1,332 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+  font-family: 'Anton', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: rgb(177, 177, 132);
+  width: 100%;
+  position: fixed;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 200px;
+}
+
+.H {
+  text-decoration: none;
+  color: rgb(19, 30, 2);
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.8em;
+}
+
+.n a {
+  color: #dfe5bcc9;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 300;
+  padding-left: 30px;
+}
+
+.n a:hover {
+  color: rgb(141, 119, 39);
+}
+
+/* ===== MAIN ===== */
+section {
+  padding: 100px 200px;
+}
+
+.main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: url(resto.jpg) no-repeat;
+  background-size: cover;
+  color: rgb(196, 31, 31);
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.main h2 { 
+  color: rgb(238, 226, 200);
+  font-size: 1.4em;
+  font-weight: 500;
+}
+
+.main h2 span {
+  margin-top: 10px;
+  color: rgb(204, 205, 161);
+  font-size: 3em;
+  font-weight: 600;
+}
+
+.main h3 {
+  color: rgb(184, 187, 156);
+  font-size: 2em;
+  font-weight: 700;
+  letter-spacing: 10px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.h {
+  color: aliceblue;
+  background-color: rgb(135, 129, 60);
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 600;
+  display: inline-block;
+  padding: 0.9375em 2.187em;
+  letter-spacing: 1px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  transition: 0.7s ease;
+}
+
+.h:hover {
+  background-color: rgb(135, 129, 60);
+  transform: scale(1.1);
+}
+
+.s a {
+  color: rgb(255, 255, 255);
+  font-size: 1.7em;
+  padding-right: 30px;
+}
+
+/* ===== TITLES ===== */
+.title {
+  display: flex;
+  justify-content: center;
+  color: rgb(125, 106, 60);
+  font-size: 2.4em;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+/* ===== CONTENT / CARDS ===== */
+.content {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: rgb(255, 255, 255);
+  width: 21.25em;
+  box-shadow: 0 5px 25px rgba(1 1 1 / 15%);
+  border-radius: 10px;
+  padding: 25px;
+  margin: 15px;
+  transition: 0.7s ease;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.icons {
+  color: rgb(191, 147, 90);
+  font-size: 8em;
+  text-align: center;
+}
+
+.info {
+  text-align: center;
+}
+
+.info h3 {
+  color: rgb(30, 18, 3);
+  font-size: 1.2em;
+  font-weight: 700;
+  margin: 10px;
+}
+
+/* ===== PROJECTS ===== */
+.Projects {
+  background-color: rgb(203, 172, 132);
+}
+
+.Projects .content {
+  margin-top: 30px;
+}
+
+.Project-card {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 255, 255); 
+  min-height: 14em;
+  width: 23em;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px;
+  transition: 0.7s ease;
+}
+
+.Project-card:hover {
+  transform: scale(1.1);
+}
+
+.Project-card:hover .project-image {
+  opacity: 0.9;
+}
+
+.project-image img {
+  width: 100%;
+}
+
+.amal {
+  padding: 1em;
+}
+
+.khayri {
+  font-size: 0.8em;
+  color: rgb(100, 68, 28);
+}
+
+.project-tittle {
+  display: flex;
+  justify-content: space-between;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+.moredetails {
+  text-decoration: none;
+  color: rgb(88, 34, 154);
+}
+
+.moredetails:hover {
+  text-decoration: none;
+  color: rgb(126, 20, 225);
+}
+
+/* ===== CONTACT ===== */
+.contact.icons {
+  font-size: 4.5em;
+}
+
+.contact .info h3 {
+  color: rgb(0, 0, 0);
+}
+
+.contact .info p {
+  font-size: 1.5em;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: rgb(177, 177, 132);
+  color: rgb(255, 255, 255);
+  padding: 2em;
+  display: flex;
+  justify-content: space-between;
+  letter-spacing: 2px;
+}
+
+.b {
+  font-size: 1.3em;
+  font-weight: 600;
+}
+
+.b span {
+  color: rgb(166, 137, 93);
+}
+
+.footer .s a {
+  font-size: 1.3em;
+  padding: 0 12px 0 0;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width:1023px) {
+  header {
+    padding: 12px 20px;
+  }
+
+  .n a {
+    padding-left: 10px;
+  }
+
+  .title {
+    font-size: 1.8em;
+  }
+
+  .section {
+    padding: 80px 20px;
+  }
+
+  .main-content h2 {
+    font-size: 1em;
+  }
+
+  .main-content h3 {
+    font-size: 1.6em;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width:641px) {
+  body {
+    font-size: 12px;
+  }
+
+  .main-content h2 {
+    font-size: 0.8em;
+  }
+
+  .main-content h3 {
+    font-size: 1.4em;
+  }
+}
+
+@media (max-width:300px) {
+  body {
+    font-size: 10px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
